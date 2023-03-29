@@ -17,7 +17,6 @@
 | accounts       | `/aa accounts <player>`              | `Get a list of alt accounts.`         | `advancedauth.admin.accounts`       |
 | changepassword | `/aa changepassword <player> <pass>` | `Change password of a player.`        | `advancedauth.admin.changepassword` |
 | forcelogin     | `/aa forcelogin <player>`            | `Forces login of a player.`           | `advancedauth.admin.forcelogin`     |
-
 | ip             | `/aa ip <player>`                    | `Get IP and country of a player.`     | `advancedauth.admin.ip`             |
 | migrate        | `/aa migrate`                        | `Start the migrate process.`          | `advancedauth.admin.migrate`        |
 | reload         | `/aa reload`                         | `Reloads plugin configuration.`       | `advancedauth.admin.reload`         |
